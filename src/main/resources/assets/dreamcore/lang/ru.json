@@ -1,0 +1,40 @@
+{
+  "autosprint.health": "Здоровье",
+  "autosprint.health2": "Здоровье2",
+  "search.placeholder": "Поиск",
+  "aspectratio.value": "Значение",
+  "nodelay.removedelay": "Убрать задержку",
+  "nodelay.removedelay.jump": "Прыжок",
+  "nodelay.removedelay.place": "Ставить",
+  "nodelay.removedelay.break": "Ломать",
+
+  "worldvisuals.modes": "Режимы",
+  "worldvisuals.modes.fog": "Туман",
+  "worldvisuals.modes.time": "Время",
+  "worldvisuals.modes.brightness": "Яркость",
+
+  "highlight.modes": "Подсвечивать",
+  "highlight.modes.targets": "Существо",
+  "highlight.modes.block": "Блоки",
+
+  "highlight.modes2": "Существа",
+  "highlight.modes2.players": "Игрок",
+  "highlight.modes2.items": "Предмет",
+
+  "entityesp.modes": "Показывать",
+  "entityesp.modes.players": "Игроков",
+  "entityesp.modes.items": "Предметы",
+
+  "commands.global.error": "Неизвестная или неполная команда, см. .help для списка команд",
+  "commands.help.description": "Показывает список доступных комманд",
+  "commands.test.description": "Комманда для тестов",
+  "commands.language.description": "Комманда для смены языка",
+
+  "commands.help.available_list": "Список доступных комманд:",
+
+  "commands.language.available_list": "Доступные языки:",
+  "commands.language.set": "Язык установлен: %s",
+  "commands.language.error_not_found": "Ошибка: Язык '%s' не найден",
+
+  "deathcoords.message": "Координаты смерти %s %s %s"
+}

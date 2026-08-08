@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "dreamcore",
+	"version": "${version}",
+	"name": "dreamcore",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"accessWidener": "dreamcore.accesswidener",
+	"icon": "assets/dreamcore/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ru.etc1337.Client"
+		]
+	},
+	"mixins": [
+		"dreamcore.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

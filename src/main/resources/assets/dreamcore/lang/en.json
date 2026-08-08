@@ -1,0 +1,42 @@
+{
+  "autosprint.health": "Health",
+  "autosprint.health2": "Health2",
+  "search.placeholder": "Search",
+  "aspectratio.value": "Value",
+  "nodelay.removedelay": "Remove delay",
+  "nodelay.removedelay.jump": "Jump",
+  "nodelay.removedelay.place": "Place",
+  "nodelay.removedelay.break": "Break",
+
+  "worldvisuals.modes": "Modes",
+  "worldvisuals.modes.fog": "Fog",
+  "worldvisuals.modes.time": "Time",
+  "worldvisuals.modes.brightness": "Brightness",
+
+  "highlight.modes": "Modes",
+  "highlight.modes.targets": "Entity",
+  "highlight.modes.block": "Blocks",
+
+  "highlight.modes2": "Entities",
+  "highlight.modes2.players": "Player",
+  "highlight.modes2.items": "Item",
+
+  "entityesp.modes": "Show",
+  "entityesp.modes.players": "Players",
+  "entityesp.modes.items": "Items",
+
+  "commands.global.error": "Unknown or incomplete command, see .help for commands",
+  "commands.help.description": "Shows list of available commands",
+  "commands.test.description": "Command for testing",
+  "commands.language.description": "Command to change language",
+
+  "commands.help.available_list": "Available commands list:",
+
+  "commands.language.available_list": "Available languages: %s",
+  "commands.language.set": "Language set to: %s",
+  "commands.language.error_not_found": "Error: Language '%s' not found",
+
+
+
+  "deathcoords.message": "Death coordinates %s %s %s"
+}
